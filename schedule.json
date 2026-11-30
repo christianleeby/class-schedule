@@ -29,7 +29,7 @@
    "status": "open",
    "match": "4 Thursdays 11:00",
    "first_class": "2026-12-03",
-   "seats_left": 4,
+   "seats_left": 3,
    "next_class": "Thu, Dec 3",
    "next_class_long": "December 3"
   },
@@ -46,10 +46,10 @@
   {
    "day": "Saturday",
    "time": "10:45\u201311:30am",
-   "status": "full",
+   "status": "open",
    "match": "4 Saturdays 10:45",
    "first_class": "2026-11-28",
-   "seats_left": 0,
+   "seats_left": 1,
    "next_class": "Sat, Dec 5",
    "next_class_long": "December 5"
   }
