@@ -8,27 +8,30 @@
    "time": "6:00\u20136:45pm",
    "status": "open",
    "match": "4 Tuesdays 6:00",
-   "first_class": "2026-12-08",
-   "next_class": "Tue, Dec 15",
-   "next_class_long": "December 15"
+   "first_class": "2026-12-22",
+   "seats_left": 1,
+   "next_class": "Tue, Dec 22",
+   "next_class_long": "December 22"
   },
   {
    "day": "Wednesday",
    "time": "6:00\u20136:45pm",
    "status": "open",
    "match": "4 Wednesdays 6:00",
-   "first_class": "2026-12-09",
+   "first_class": "2026-12-16",
+   "seats_left": 2,
    "next_class": "Wed, Dec 16",
    "next_class_long": "December 16"
   },
   {
    "day": "Thursday",
    "time": "11:00\u201311:45am",
-   "status": "open",
+   "status": "full",
    "match": "4 Thursdays 11:00",
    "first_class": "2026-12-10",
-   "next_class": "Thu, Dec 10",
-   "next_class_long": "December 10"
+   "seats_left": 0,
+   "next_class": "Thu, Dec 17",
+   "next_class_long": "December 17"
   },
   {
    "day": "Saturday",
@@ -46,6 +49,7 @@
    "status": "open",
    "match": "4 Saturdays 10:45",
    "first_class": "2026-12-26",
+   "seats_left": 1,
    "next_class": "Sat, Dec 26",
    "next_class_long": "December 26"
   }
