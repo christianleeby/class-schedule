@@ -28,10 +28,10 @@
    "time": "11:00\u201311:45am",
    "status": "open",
    "match": "4 Thursdays 11:00",
-   "first_class": "2026-12-31",
-   "seats_left": 2,
-   "next_class": "Thu, Dec 31",
-   "next_class_long": "December 31"
+   "first_class": "2027-01-07",
+   "seats_left": 3,
+   "next_class": "Thu, Jan 7",
+   "next_class_long": "January 7"
   },
   {
    "day": "Saturday",
